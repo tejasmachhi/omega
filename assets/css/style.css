@@ -154,8 +154,10 @@ header.mobile-header #myLinks ul li a.active {
 }
 
 .custom-btn {
+  box-sizing      : border-box;
   font-family     : "Open Sans";
   width           : auto;
+  max-width       : 100%;
   min-width       : 146px;
   height          : 48px;
   padding         : 0 26px;
@@ -1679,8 +1681,10 @@ html {
 }
 
 .tier-card .custom-btn {
+  box-sizing: border-box;
   margin-top: auto;
   width     : 100%;
+  min-width : 0;
 }
 
 /* Contact Layout & Form */
