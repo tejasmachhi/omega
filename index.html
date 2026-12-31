@@ -208,44 +208,91 @@
     <section class="care-section" id="clinical-data">
       <div class="container">
         <div class="care-info">
-          <h3>Setting New Care Standards</h3>
+          <h3>Proven Clinical Dose Reduction</h3>
+          <p>See how Omega’s AI-guided FluoroShield™ system dramatically lowers average patient radiation exposure (effective dose in mSv) across key interventional procedures.</p>
+        </div>
 
-          <p>How much does AI-Imaging with FluoroShield™ reduce radiation exposure compared to conventional systems?</p>
+        <div class="dose-chart-card">
+          <div class="dose-chart-header">
+            <div>
+              <h4>Average Patient Radiation Dose (mSv)</h4>
+              <p>Conventional Imaging System vs. FluoroShield™ AI</p>
+            </div>
+            <div class="dose-chart-legend">
+              <span><i class="legend-dot conventional"></i> Conventional System</span>
+              <span><i class="legend-dot ai"></i> FluoroShield™ AI</span>
+            </div>
+          </div>
 
-          <div class="dose-table-wrap">
-            <table class="dose-table">
-              <thead>
-                <tr>
-                  <th>Procedure Type</th>
-                  <th>Conventional System</th>
-                  <th>With FluoroShield™ AI</th>
-                  <th>Dose Reduction</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Cardiac Cath Lab (Fluoro)</td>
-                  <td>100% Baseline</td>
-                  <td>16% Exposure</td>
-                  <td><span class="dose-badge">Up to 84%</span></td>
-                </tr>
-                <tr>
-                  <td>GI Endoscopy (ERCP)</td>
-                  <td>100% Baseline</td>
-                  <td>22% Exposure</td>
-                  <td><span class="dose-badge">Up to 78%</span></td>
-                </tr>
-                <tr>
-                  <td>Peripheral Vascular</td>
-                  <td>100% Baseline</td>
-                  <td>20% Exposure</td>
-                  <td><span class="dose-badge">Up to 80%</span></td>
-                </tr>
-              </tbody>
-            </table>
+          <div class="dose-chart-grid">
+            <!-- Y-axis grid lines -->
+            <div class="chart-y-axis">
+              <span>25</span>
+              <span>20</span>
+              <span>15</span>
+              <span>10</span>
+              <span>5</span>
+              <span>0</span>
+            </div>
+
+            <div class="chart-bars-area">
+              <div class="chart-group">
+                <div class="chart-bars">
+                  <div class="bar-col">
+                    <span class="bar-value">4.0</span>
+                    <div class="bar bar-conventional" style="--h: 16%;" title="ERCP Conventional: 4.0 mSv"></div>
+                  </div>
+                  <div class="bar-col">
+                    <span class="bar-value ai">1.5</span>
+                    <div class="bar bar-ai" style="--h: 6%;" title="ERCP FluoroShield AI: 1.5 mSv"></div>
+                  </div>
+                </div>
+                <div class="chart-label">
+                  <strong>ERCP</strong>
+                  <span class="reduction-pill">−62.5%</span>
+                </div>
+              </div>
+
+              <div class="chart-group">
+                <div class="chart-bars">
+                  <div class="bar-col">
+                    <span class="bar-value">7.0</span>
+                    <div class="bar bar-conventional" style="--h: 28%;" title="DCA Conventional: 7.0 mSv"></div>
+                  </div>
+                  <div class="bar-col">
+                    <span class="bar-value ai">2.7</span>
+                    <div class="bar bar-ai" style="--h: 10.8%;" title="DCA FluoroShield AI: 2.7 mSv"></div>
+                  </div>
+                </div>
+                <div class="chart-label">
+                  <strong>DCA</strong>
+                  <span class="reduction-pill">−61.4%</span>
+                </div>
+              </div>
+
+              <div class="chart-group">
+                <div class="chart-bars">
+                  <div class="bar-col">
+                    <span class="bar-value">23.0</span>
+                    <div class="bar bar-conventional" style="--h: 92%;" title="PCI Conventional: 23.0 mSv"></div>
+                  </div>
+                  <div class="bar-col">
+                    <span class="bar-value ai">8.8</span>
+                    <div class="bar bar-ai" style="--h: 35.2%;" title="PCI FluoroShield AI: 8.8 mSv"></div>
+                  </div>
+                </div>
+                <div class="chart-label">
+                  <strong>PCI (Stent, Ablation)</strong>
+                  <span class="reduction-pill">−61.7%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dose-chart-foot">
+            <p><i class="fa-solid fa-circle-info"></i> Based on published clinical study averages (61.8% reduction in patient exposure with AI collimation, Bang <em>et al.</em>, 2020). <strong>ERCP</strong> = Endoscopic Retrograde Cholangiopancreatography &bull; <strong>DCA</strong> = Diagnostic Coronary Angiogram &bull; <strong>PCI</strong> = Percutaneous Coronary Intervention.</p>
           </div>
         </div>
-        <div class="care-machine"><img src="assets/img/care-img png.png" alt="care-img"></div>
       </div>
     </section>
 
@@ -273,7 +320,7 @@
             </h3>
             <a class="img-link" href="#">
               <figure>
-                <img src="assets/img/article-img-1.png">
+                <img src="assets/img/article-editorial.jpg" alt="Interventional radiology imaging suite">
               </figure>
             </a>
 
@@ -289,7 +336,7 @@
             </h3>
             <a class="img-link" href="#">
               <figure>
-                <img src="assets/img/article-img-2.png">
+                <img src="assets/img/article-event.jpg" alt="Medical technology conference symposium">
               </figure>
             </a>
 
@@ -306,7 +353,7 @@
             </h3>
             <a class="img-link" href="#">
               <figure>
-                <img src="assets/img/article-img-3.png">
+                <img src="assets/img/article-press.jpg" alt="Modern medical technology headquarters">
               </figure>
             </a>
 

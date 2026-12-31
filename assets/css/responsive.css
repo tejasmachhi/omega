@@ -251,12 +251,12 @@
     }
 
     .article-list {
-        flex-wrap: wrap;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .article-list li {
-        width        : 48%;
-        margin-bottom: 20px;
+        width        : auto;
+        margin-bottom: 0;
     }
 
     .product-grid {
@@ -299,8 +299,12 @@
         font-size: 32px;
     }
 
+    .expo-demo-img .expo-demo-img-wrap {
+        grid-template-columns: 1fr;
+    }
+
     .expo-demo-img .expo-demo-img-wrap img {
-        max-width: 70%;
+        max-width: 100%;
         width    : 100%;
     }
 
@@ -330,9 +334,13 @@
         }
     }
 
+    .article-list {
+        grid-template-columns: 1fr;
+    }
+
     .article-list li {
-        width        : 100%;
-        margin-bottom: 20px;
+        width        : auto;
+        margin-bottom: 0;
     }
 
     .page-hero {
@@ -393,6 +401,28 @@
     .footer-bottom-inner {
         flex-direction: column;
         text-align    : center;
+    }
+
+    .dose-chart-card {
+        padding: 22px 16px;
+    }
+
+    .chart-bars-area {
+        gap: 10px;
+    }
+
+    .bar-col {
+        width: 28px;
+    }
+
+    .chart-bars {
+        height : 210px;
+        gap    : 8px;
+        padding: 0 4px;
+    }
+
+    .chart-y-axis {
+        height: 268px;
     }
 }
 

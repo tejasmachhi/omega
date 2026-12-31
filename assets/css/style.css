@@ -155,9 +155,11 @@ header.mobile-header #myLinks ul li a.active {
 
 .custom-btn {
   font-family     : "Open Sans";
-  width           : 146px;
+  width           : auto;
+  min-width       : 146px;
   height          : 48px;
-  border          : none;
+  padding         : 0 26px;
+  border          : 2px solid transparent;
   outline         : none;
   border-radius   : 50px;
   background-color: #3783ca;
@@ -165,6 +167,7 @@ header.mobile-header #myLinks ul li a.active {
   font-size       : 14px;
   font-weight     : 700;
   cursor          : pointer;
+  white-space     : nowrap;
 }
 
 .custom-btn:hover {
@@ -175,9 +178,11 @@ header.mobile-header #myLinks ul li a.active {
 
 .custom-btn-video {
   font-family     : "Open Sans";
-  width           : 146px;
+  width           : auto;
+  min-width       : 146px;
   height          : 48px;
-  border          : none;
+  padding         : 0 22px;
+  border          : 2px solid transparent;
   outline         : none;
   border-radius   : 50px;
   background-color: transparent;
@@ -185,6 +190,7 @@ header.mobile-header #myLinks ul li a.active {
   font-size       : 14px;
   font-weight     : 700;
   cursor          : pointer;
+  white-space     : nowrap;
 }
 
 
@@ -399,97 +405,92 @@ header.mobile-header #myLinks ul li a.active {
 
 }
 
-.exposure-section {}
+.exposure-section {
+  padding: 56px 0 64px;
+}
 
 .expo-info {
   display       : flex;
   flex-direction: column;
   position      : relative;
-  padding       : 50px 50px 50px 0;
-  height        : 100%;
-  min-height    : 725px;
+  padding       : 48px 48px 40px;
+  height        : auto;
+  min-height    : auto;
+  background    : #ebf6ff;
+  border-radius : 24px;
+  margin-bottom : 32px;
 }
 
-.expo-info::before {
-  content                : '';
-  position               : absolute;
-  background             : #ebf6ff;
-  height                 : 100%;
-  width                  : 70%;
-  top                    : 0;
-  left                   : -600px;
-  z-index                : -1;
-  border-top-right-radius: 50px;
-}
-
-
+.expo-info::before,
 .expo-info:after {
-  content                : '';
-  position               : absolute;
-  background             : #ebf6ff;
-  height                 : 100%;
-  width                  : 70%;
-  top                    : 0;
-  left                   : 0;
-  z-index                : -1;
-  border-top-right-radius: 50px;
+  display: none;
 }
 
 .expo-heading h2 {
-  width      : 653px;
-  height     : 136px;
-  font-family: Open Sans;
-  font-size  : 52px;
-  font-weight: 600;
-  line-height: 68px;
-  text-align : left;
-  color      : #000;
+  width        : auto;
+  max-width    : 653px;
+  height       : auto;
+  font-family  : "Open Sans", sans-serif;
+  font-size    : 46px;
+  font-weight  : 600;
+  line-height  : 1.25;
+  text-align   : left;
+  color        : #003366;
+  margin       : 0 0 20px;
 }
 
 .expo-brief {
-  width                   : 734px;
-  height                  : 192px;
-  font-family             : Open Sans;
-  font-size               : 20px;
-  font-weight             : 400;
-  line-height             : 32px;
-  text-align              : left;
-  text-underline-position : from-font;
-  text-decoration-skip-ink: none;
-  color                   : #585858;
+  width      : auto;
+  max-width  : 780px;
+  height     : auto;
+  font-family: "Open Sans", sans-serif;
+  font-size  : 18px;
+  font-weight: 400;
+  line-height: 1.65;
+  text-align : left;
+  color      : #585858;
+}
+
+.expo-brief p {
+  margin: 0;
 }
 
 .expo-bg {
-  z-index : -1;
-  top     : -412px;
-  right   : 135px;
-  position: relative;
+  display: none;
 }
 
 .expo-demo-img {
-  margin-top: -282px;
+  margin-top: 0;
+}
+
+.expo-demo-img .risk-info {
+  margin-top: 28px;
 }
 
 .expo-demo-img .risk-info img {
-  height: auto;
-  width : 100%;
+  height : auto;
+  width  : 100%;
+  display: block;
 }
 
 .expo-demo-img .expo-demo-img-wrap {
-  position: relative;
-  left    : 84px;
-  display : flex;
-  gap     : 20px;
+  position             : relative;
+  left                 : 0;
+  display              : grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap                  : 24px;
 }
 
 .expo-demo-img .expo-demo-img-wrap img {
-  width        : 50%;
-  max-width    : 530.6px;
+  width        : 100%;
+  max-width    : 100%;
   height       : auto;
   border-radius: 20px;
-  margin       : 15px;
-  transition   : opacity 0.3s;
-  z-index      : 2;
+  margin       : 0;
+  display      : block;
+  object-fit   : cover;
+  box-shadow   : 0 12px 28px rgba(0, 51, 102, 0.1);
+  transition   : transform 0.3s ease, opacity 0.3s ease;
 }
 
 .expo-demo-img .expo-demo-img-wrap img {
@@ -677,91 +678,122 @@ header.mobile-header #myLinks ul li a.active {
 /* css for article section */
 
 .article-section {
-  padding: 50px;
+  padding   : 72px 0;
+  background: #f8fbff;
 }
 
 
 .article-heading h2 {
   text-align   : center;
-  font-size    : 52px;
+  font-size    : 42px;
   font-weight  : 700;
+  color        : #003366;
   margin       : 0;
-  margin-bottom: 50px;
-  line-height  : 68px;
+  margin-bottom: 44px;
+  line-height  : 1.25;
 }
 
 
 .article-list {
-  margin     : 0;
-  padding    : 0;
-  list-style : none;
-  display    : flex;
-  gap        : 20px;
-  align-items: center;
-
+  margin               : 0;
+  padding              : 0;
+  list-style           : none;
+  display              : grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap                  : 28px;
+  align-items          : stretch;
 }
 
 .article-list li {
-  padding: 0;
-  margin : 0;
-  width  : 33.33%;
+  padding       : 0;
+  margin        : 0;
+  width         : auto;
+  background    : #fff;
+  border        : 1px solid #dfedf8;
+  border-radius : 18px;
+  overflow      : hidden;
+  box-shadow    : 0 10px 26px rgba(0, 51, 102, 0.06);
+  display       : flex;
+  flex-direction: column;
+  transition    : transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.article-list li:hover {
+  transform : translateY(-5px);
+  box-shadow: 0 18px 34px rgba(0, 51, 102, 0.12);
 }
 
 .article-list li h3 {
   margin          : 0;
-  margin-bottom   : 10px;
-  padding         : 0px;
-  background-color: #EBF6FF;
-  font-size       : 28px;
-  font-weight     : 600;
-  line-height     : 65px;
+  padding         : 14px 20px;
+  background-color: #ebf6ff;
+  color           : #003366;
+  font-size       : 18px;
+  font-weight     : 700;
+  line-height     : 1.4;
   text-align      : center;
-
+  border-bottom   : 1px solid #d7e8f7;
 }
 
 .article-list li .img-link {
-  cursor: pointer;
+  cursor : pointer;
+  display: block;
 }
 
 .article-list li .img-link figure {
-  margin       : 0;
-  margin-bottom: 10px;
-  text-align   : center;
-  border       : 0.33px solid #dedede;
-  overflow     : hidden;
+  margin         : 0;
+  padding        : 0;
+  height         : 220px;
+  background     : #e6f2fc;
+  display        : flex;
+  align-items    : center;
+  justify-content: center;
+  border-bottom  : 1px solid #eef5fc;
+  overflow       : hidden;
 }
 
 .article-list li .img-link figure img {
-  transition: all ease 0.3s;
+  width     : 100%;
+  height    : 100%;
+  object-fit: cover;
+  display   : block;
+  transition: transform 0.35s ease;
 }
 
 .article-list li .img-link:hover figure img {
-  transform: scale(1.3);
+  transform: scale(1.06);
 }
 
 .article-list li p {
-  margin       : auto;
-  margin-bottom: 10px;
-  font-family  : Open Sans;
-  font-size    : 24px;
-  font-weight  : 400;
-  line-height  : 38px;
-  text-align   : left;
-  color        : #000;
+  margin     : 0;
+  padding    : 22px 22px 14px;
+  font-family: "Open Sans", sans-serif;
+  font-size  : 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align : left;
+  color      : #1c2b3a;
+  flex       : 1;
 }
 
 .article-list li a.link {
-  font-family: Open Sans;
-  font-size  : 20px;
+  display    : inline-flex;
+  align-items: center;
+  gap        : 6px;
+  padding    : 0 22px 22px;
+  font-family: "Open Sans", sans-serif;
+  font-size  : 15px;
   font-weight: 700;
-  line-height: 27.24px;
+  line-height: 1.4;
   text-align : left;
-  color      : #003366;
+  color      : #3783ca;
   cursor     : pointer;
+  transition : color 0.2s ease;
+}
 
-  &:hover {
-    text-decoration: underline;
-  }
+.article-list li a.link:hover {
+  color          : #003366;
+  text-decoration: underline;
 }
 
 /* css for modern footer */
@@ -1034,54 +1066,202 @@ html {
   align-items: center;
 }
 
-/* Care section dose table */
-.dose-table-wrap {
-  margin-top      : 28px;
-  background      : #fff;
-  border-radius   : 16px;
-  box-shadow      : 0 10px 30px rgba(0, 51, 102, 0.08);
-  overflow-x      : auto;
-  border          : 1px solid #d7e8f7;
+/* Care section real bar chart UI */
+.dose-chart-card {
+  background   : #fff;
+  border       : 1px solid #d7e8f7;
+  border-radius: 20px;
+  padding      : 34px 36px 26px;
+  box-shadow   : 0 14px 36px rgba(0, 51, 102, 0.08);
+  max-width    : 980px;
+  margin       : 0 auto;
 }
 
-.dose-table {
-  width          : 100%;
-  border-collapse: collapse;
-  min-width      : 540px;
-  text-align     : left;
+.dose-chart-header {
+  display        : flex;
+  justify-content: space-between;
+  align-items    : flex-start;
+  gap            : 20px;
+  flex-wrap      : wrap;
+  margin-bottom  : 30px;
 }
 
-.dose-table thead {
-  background: #003366;
-  color     : #fff;
+.dose-chart-header h4 {
+  font-size: 22px;
+  color    : #003366;
+  margin   : 0 0 4px;
 }
 
-.dose-table th,
-.dose-table td {
-  padding  : 14px 20px;
-  font-size: 15px;
+.dose-chart-header p {
+  font-size: 14px;
+  color    : #585858;
+  margin   : 0;
 }
 
-.dose-table tbody tr {
-  border-bottom: 1px solid #e6f0f8;
+.dose-chart-legend {
+  display    : flex;
+  align-items: center;
+  gap        : 18px;
+  flex-wrap  : wrap;
+  font-size  : 13px;
+  font-weight: 600;
+  color      : #2f3b48;
 }
 
-.dose-table tbody tr:last-child {
-  border-bottom: none;
+.dose-chart-legend span {
+  display    : inline-flex;
+  align-items: center;
+  gap        : 8px;
 }
 
-.dose-table tbody tr:nth-child(even) {
-  background: #f5faff;
-}
-
-.dose-badge {
+.legend-dot {
+  width        : 12px;
+  height       : 12px;
+  border-radius: 4px;
   display      : inline-block;
-  padding      : 4px 12px;
+}
+
+.legend-dot.conventional {
+  background: #1d2d3e;
+}
+
+.legend-dot.ai {
+  background: linear-gradient(180deg, #4ba0ec 0%, #26629a 100%);
+}
+
+.dose-chart-grid {
+  display              : grid;
+  grid-template-columns: 36px 1fr;
+  gap                  : 14px;
+  align-items          : end;
+}
+
+.chart-y-axis {
+  height         : 318px;
+  display        : flex;
+  flex-direction : column;
+  justify-content: space-between;
+  align-items    : flex-end;
+  font-size      : 12px;
+  font-weight    : 600;
+  color          : #6f8193;
+  padding-bottom : 58px;
+}
+
+.chart-bars-area {
+  display              : grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap                  : 28px;
+  position             : relative;
+}
+
+.chart-group {
+  display       : flex;
+  flex-direction: column;
+  align-items   : center;
+}
+
+.chart-bars {
+  height       : 260px;
+  width        : 100%;
+  display      : flex;
+  align-items  : flex-end;
+  justify-content: center;
+  gap          : 14px;
+  padding      : 0 10px;
+  border-bottom: 2px solid #cbdceb;
+  background   : repeating-linear-gradient(
+    to top,
+    transparent,
+    transparent calc(20% - 1px),
+    #eef5fc calc(20% - 1px),
+    #eef5fc 20%
+  );
+}
+
+.bar-col {
+  display        : flex;
+  flex-direction : column;
+  align-items    : center;
+  justify-content: flex-end;
+  height         : 100%;
+  width          : 44px;
+}
+
+.bar-value {
+  font-size    : 13px;
+  font-weight  : 700;
+  color        : #1d2d3e;
+  margin-bottom: 6px;
+}
+
+.bar-value.ai {
+  color: #26629a;
+}
+
+.bar {
+  width        : 100%;
+  height       : var(--h);
+  min-height   : 12px;
+  border-radius: 8px 8px 0 0;
+  transition   : transform 0.25s ease, filter 0.25s ease;
+  cursor       : pointer;
+}
+
+.bar:hover {
+  transform: translateY(-3px);
+  filter   : brightness(1.08);
+}
+
+.bar-conventional {
+  background: linear-gradient(180deg, #34475a 0%, #162330 100%);
+}
+
+.bar-ai {
+  background: linear-gradient(180deg, #4ba0ec 0%, #225c94 100%);
+}
+
+.chart-label {
+  margin-top    : 12px;
+  text-align    : center;
+  display       : flex;
+  flex-direction: column;
+  align-items   : center;
+  gap           : 6px;
+  min-height    : 46px;
+}
+
+.chart-label strong {
+  font-size: 14px;
+  color    : #003366;
+}
+
+.reduction-pill {
+  display      : inline-block;
+  padding      : 3px 10px;
   border-radius: 999px;
   background   : #e3f2fd;
   color        : #003366;
+  font-size    : 12px;
   font-weight  : 700;
-  font-size    : 13px;
+}
+
+.dose-chart-foot {
+  margin-top : 24px;
+  padding-top: 16px;
+  border-top : 1px solid #e6f0f8;
+}
+
+.dose-chart-foot p {
+  font-size  : 12.5px;
+  line-height: 1.6;
+  color      : #5f7183;
+  margin     : 0;
+}
+
+.dose-chart-foot i {
+  color       : #3783ca;
+  margin-right: 4px;
 }
 
 /* ================================
